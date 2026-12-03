@@ -1,10 +1,10 @@
 # Core modules (mandatory)
-jupyterlite-core==0.8.0
-jupyterlab~=4.6.0
-notebook~=7.6.0
+jupyterlite-core==0.8.7
+jupyterlab~=4.6.6
+notebook~=7.6.5
 
 # Python kernel (optional)
-jupyterlite-pyodide-kernel==0.8.0
+jupyterlite-pyodide-kernel==0.8.7
 
 # JavaScript kernel (optional)
 jupyterlite-javascript-kernel==0.3.0
@@ -40,5 +40,5 @@ ipycanvas>=0.9.1
 ipyleaflet
 
 # Python: plotting libraries (optional)
-plotly>=6,<7
+plotly>=7,<8
 bqplot
