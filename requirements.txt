@@ -40,5 +40,5 @@ ipycanvas>=0.9.1
 ipyleaflet
 
 # Python: plotting libraries (optional)
-plotly>=6,<7
+plotly>=7,<8
 bqplot
